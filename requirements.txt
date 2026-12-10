@@ -1,6 +1,6 @@
 cffi==2.1.1
 charset-normalizer==3.5.2
-cryptography==50.0.2
+cryptography==51.0.1
 pdfminer.six==20260107
 pdfplumber==0.11.10
 pillow==13.0.0
